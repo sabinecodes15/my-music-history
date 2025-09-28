@@ -1,0 +1,8 @@
+services:
+  postgres:
+    image: postgres:17
+    env_file: .env
+    volumes:
+      - music-history:/var/lib/postgresql/data
+volumes:
+  music-history:
